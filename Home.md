@@ -46,7 +46,7 @@ GET
 * “-1 vorhanden” //QR-Code gibt es schon
 * “-1 Kassa” //Die Kasse vom Betrieb gibt es nicht
 
-# /api/Userrabatte/use.
+# /api/Userrabatte/use.json
 ## PUT:
 * code
 ## Fehler:
