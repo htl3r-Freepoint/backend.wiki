@@ -31,6 +31,7 @@ Addresse
 * vorname
 * nachname
 * passwort
+* type //entweder null oder "google"
 ## Fehler:
 * “-1 Username“ //Username schon vorhanden
 * “-1 Email” //Email schon vorhanden
