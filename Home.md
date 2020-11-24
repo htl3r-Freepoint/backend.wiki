@@ -1,5 +1,4 @@
-# /api/{id}/Userrabatte.json //{id} --> Rabatt Code; Wenn < 0 --> liefert alle zurück
-GET
+
 
 # /api/Add_QrCode_API.json
 ## POST:
