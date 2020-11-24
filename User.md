@@ -2,9 +2,9 @@
 ## GET/POST:
 * username
 * email
-* vorname
+* vorname //sollte null sein
 * nachname //sollte null sein
-* passwort //sollte null sein
+* passwort 
 * type //entweder null oder "google"
 ## Fehler:
 * “-1 Username“ //Username schon vorhanden
