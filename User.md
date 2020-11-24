@@ -3,8 +3,8 @@
 * username
 * email
 * vorname
-* nachname
-* passwort
+* nachname //sollte null sein
+* passwort //sollte null sein
 * type //entweder null oder "google"
 ## Fehler:
 * “-1 Username“ //Username schon vorhanden
