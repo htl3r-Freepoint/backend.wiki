@@ -1,15 +1,4 @@
-# /api/firma.json
-## GET/POST:
-* owner
-* Name
-* kontakt
-* XEuro
-* datei
-* domain
-## Fehler:
-* “-1 Firmenname“ //Firmenname existiert schon
-* “-1 Domain“ //Domain existiert schon
-* “-1 Missing“ //Eine oder mehrere Sachen wurden nicht ausgefüllt
+
 # /api/punkte.json
 GET
 # /api/{id}/rabatt.json //{id} = Firma ID; Wenn {id} < 0 --> Dann gibt es alle Rabatte aus
