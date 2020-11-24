@@ -1,0 +1,2 @@
+# /api/punkte.json
+GET
