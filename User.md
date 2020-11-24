@@ -1,6 +1,9 @@
 # /api/user.json
 ## GET/POST:
-* username
+Params:
+|Name|Type|
+|---|---|
+|username|string|
 * email
 * vorname //sollte null sein
 * nachname //sollte null sein
