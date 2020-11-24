@@ -2,6 +2,8 @@
 //{id} --> Rabatt Code; Wenn < 0 --> liefert alle zurück
 * GET
 
+-------------------------------------------
+
 # /api/Userrabatte/use.json
 ## PUT:
 * code
