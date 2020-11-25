@@ -31,9 +31,9 @@ Params:
 Rückgabe:
 |Name|Type|Nullable|
 |---|---|---|
-|email|string|no|
-|username|string|no|
-|verified|boolean|no|
+|email|string|nein|
+|username|string|nein|
+|verified|boolean|nein|
 ## Fehler
 |Fehler|Beschreibung|
 |---|---|
