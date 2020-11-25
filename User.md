@@ -27,6 +27,13 @@ Params:
 |email|string|nein|
 |passwort|string|nein|
 |type|string|ja|
+
+Rückgabe:
+|Name|Type|Nullable|
+|---|---|---|
+|email|string|no|
+|username|string|no|
+|verified|boolean|no|
 ## Fehler
 |Fehler|Beschreibung|
 |---|---|
