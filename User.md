@@ -16,6 +16,10 @@ Params:
 |-1 Email|Email schon vorhanden|
 |-1 Login not Accepted|Es MUSS entweder "google" oder null (für standart login) sein|
 
+***
+
+***
+
 # /api/loginUser.json
 ## POST
 Params:
@@ -29,3 +33,4 @@ Params:
 |---|---|
 |-1 Too Many|Es wurden zu viele User gefunden(SEHR unwarscheinlich)|
 |-1 Not found|User wurde nicht gefunden|
+***
