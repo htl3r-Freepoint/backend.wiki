@@ -18,7 +18,6 @@ Params:
 
 ***
 
-***
 
 # /api/loginUser.json
 ## POST
