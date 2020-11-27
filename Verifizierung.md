@@ -7,4 +7,4 @@ Du musst eine Seite machen, auf die man kommt, wenn man den Link in der Email dr
 |Name|Grund|
 |---|---|
 |404 NOT FOUND|Der Code wurde nicht gefunden|
-|-1 user already verified|Der benutzer ist bereiz verifiziert|
+|-1 user already verified|Der benutzer ist bereits verifiziert|
