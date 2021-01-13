@@ -13,7 +13,7 @@
 Params:
 |Name|Type|Nullable|Beispiel|
 |---|---|---|---|
-|name|string|ja||
+|name|string|ja|Name vom Design|
 |datei|string|nein||
 |firmanname|string|nein||
 |typ|string|nein|Logo, Hintergrund, ...|
