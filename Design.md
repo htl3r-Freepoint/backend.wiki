@@ -1,12 +1,24 @@
 # /api/GetDesign.json
 ## POST:
-* firmenname
+|Name|Type|Nullable|
+|---|---|---|
+|firmenname|string|nein|
 ## Fehler:
-* -1 Firma nicht gefunden
-* -1 zu viele Firmen gefunden
+|Fehler|
+|---|
+|-1 Firma nicht gefunden|
+|-1 zu viele Firmen gefunden|
 # /api/SaveDesign.json
 ## POST:
-* firmenname
+Params:
+|Name|Type|Nullable|Beispiel|
+|---|---|---|---|
+|name|string|ja||
+|datei|string|nein||
+|firmanname|string|nein||
+|typ|string|nein|Logo, Hintergrund, ...|
 ## Fehler:
-* -1 Firma nicht gefunden
-* -1 zu viele Firmen gefunden
+|Fehler|
+|---|
+|-1 Firma nicht gefunden|
+|-1 zu viele Firmen gefunden|
