@@ -1,4 +1,4 @@
-# /api/AddQrCode..json
+# /api/AddQrCode.json
 ## POST:
 * Code
 * UserId
