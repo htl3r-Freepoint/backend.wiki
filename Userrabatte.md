@@ -1,6 +1,8 @@
 # /api/Userrabatte.json
 ## POST:
-
+|Name|Typ|nullable|
+|---|---|---|
+|id|int|nein|
 
 -------------------------------------------
 
