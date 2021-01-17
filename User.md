@@ -41,7 +41,7 @@ Rückgabe:
 |-1 Not found|User wurde nicht gefunden|
 ***
 
-# /api/sendMail
+# /api/sendMail.json
 ## POST
 Params:
 |Name|Type|Nullable|
