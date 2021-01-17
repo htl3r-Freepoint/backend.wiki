@@ -40,3 +40,11 @@ Rückgabe:
 |-1 Too Many|Es wurden zu viele User gefunden(SEHR unwarscheinlich)|
 |-1 Not found|User wurde nicht gefunden|
 ***
+
+# /api/sendMail
+## POST
+Params:
+|Name|Type|Nullable|
+|---|---|---|
+|UserID|int|nein|
+|email|string|nein|
