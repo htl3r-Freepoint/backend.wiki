@@ -29,6 +29,7 @@ Rückgabe:
 
 
 # /api/loginUser.json
+Wenn der Hash ungültig ist, wird ein neuer generiert und zurück gegeben
 ## POST
 Params:
 |Name|Type|Nullable|
