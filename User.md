@@ -1,5 +1,5 @@
-# /api/user.json
-## GET/POST:
+# /api/RegisterUser.json
+## POST:
 Params:
 |Name|Type|Nullable|
 |---|---|---|
@@ -9,6 +9,15 @@ Params:
 |nachname|string|ja|
 |passwort|string|nein|
 |type|string|ja|
+
+Rückgabe:
+|Name|Type|
+|---|---|
+|email|string|
+|username|string|
+|verified|boolean|
+|id|int|
+|hash|string|
 ## Fehler:
 |Fehler|Beschreibung|
 |---|---|
@@ -29,11 +38,13 @@ Params:
 |type|string|ja|
 
 Rückgabe:
-|Name|Type|Nullable|
-|---|---|---|
-|email|string|nein|
-|username|string|nein|
-|verified|boolean|nein|
+|Name|Type|
+|---|---|
+|email|string|
+|username|string|
+|verified|boolean|
+|id|int|
+|hash|string|
 ## Fehler
 |Fehler|Beschreibung|
 |---|---|
