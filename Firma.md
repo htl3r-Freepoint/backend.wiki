@@ -1,12 +1,16 @@
 # /api/firma.json
-## GET/POST:
-* owner
-* Name
-* kontakt
-* XEuro
-* datei
-* domain
+## POST:
+|Name|Type|Nullable|
+|---|---|---|
+|owner|string|nein|
+|Name|sting|nein|
+|kontakt|string|nein|
+|XEuro|int|nein|
+|datei|string|nein|
+|domain|string|nein|
 ## Fehler:
-* “-1 Firmenname“ //Firmenname existiert schon
-* “-1 Domain“ //Domain existiert schon
-* “-1 Missing“ //Eine oder mehrere Sachen wurden nicht ausgefüllt
+|Fehler|Beschreibung|
+|---|---|
+|-1 Firmenname|Firmenname existiert schon|
+|-1 Domain|Domain existiert schon|
+|-1 Missing|Eine oder mehrere Sachen wurden nicht ausgefüllt|
