@@ -3,11 +3,14 @@
 |Name|Type|Nullable|
 |---|---|---|
 |firmenname|string|nein|
+|id|int|nein|
+|hash|string|nein|
 ## Fehler:
-|Fehler|
-|---|
-|-1 Firma nicht gefunden|
-|-1 zu viele Firmen gefunden|
+|Fehler|Beschreibung|
+|---|---|
+|-1 Firma nicht gefunden||
+|-1 zu viele Firmen gefunden||
+|-1 invalid|hash ist nicht gültig|
 # /api/SaveDesign.json
 ## POST:
 Params:
