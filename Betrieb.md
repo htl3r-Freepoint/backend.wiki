@@ -1,11 +1,21 @@
-# /api/betrieb.json
+# /api/SaveBetrieb.json
 ## GET/POST:
-* Firma //man muss die ID angeben
-Addresse
-* Ort
-* PLZ
+|Name|Type|Nullable|
+|---|---|---|
+|UserID|int|nein|
+|hash|string|nein|
+|firma|string|nein|
+|addresse|string|nein|
+|Ort|string|nein|
+|PLZ|string|nein|
+|laengengrad|string|ja|
+|breitengrad|string|ja|
 ## Fehler:
-* “-1 Firma“ //Firma existiert nicht
+|Fehler|Beschreibung|
+|---|---|
+|-1 invalid|Hash ist nicht gültig|
+|||
+
 
 # /api/GetBetrieb.json
 Liefert ALLE Standorte von einer bestimmten Firma
