@@ -3,7 +3,12 @@
 |Name|Typ|nullable|
 |---|---|---|
 |id|int|nein|
+|UserID|int|nein|
+|hash|string|nein|
 
+|Fehler|Beschreibung|
+|---|---|
+|-1 invalid|Hash ist nicht gültig|
 -------------------------------------------
 
 # /api/Userrabatte/use.json
