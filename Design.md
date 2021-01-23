@@ -10,7 +10,7 @@
 |---|---|
 |-1 Firma nicht gefunden||
 |-1 zu viele Firmen gefunden||
-|-1 invalid|hash ist nicht gültig|
+|-1 invalid|Hash ist nicht gültig|
 # /api/SaveDesign.json
 ## POST:
 Params:
@@ -20,8 +20,11 @@ Params:
 |datei|string|nein||
 |firmanname|string|nein||
 |typ|string|nein|Logo, Hintergrund, ...|
+|id|int|nein||
+|hash|string|nein||
 ## Fehler:
-|Fehler|
-|---|
-|-1 Firma nicht gefunden|
-|-1 zu viele Firmen gefunden|
+|Fehler|Beschreibung|
+|---|---|
+|-1 Firma nicht gefunden||
+|-1 zu viele Firmen gefunden||
+|-1 invalid|Hash ist nicht gültig|
