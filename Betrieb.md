@@ -1,5 +1,5 @@
 # /api/SaveBetrieb.json
-## GET/POST:
+## POST:
 |Name|Type|Nullable|
 |---|---|---|
 |UserID|int|nein|
