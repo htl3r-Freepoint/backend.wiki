@@ -54,9 +54,17 @@ Rückgabe:
 ***
 
 # /api/sendMail.json
+Falls der User die Mail noch einmal senden will
 ## POST
 Params:
 |Name|Type|Nullable|
 |---|---|---|
 |UserID|int|nein|
+|hash|string|nein|
 |email|string|nein|
+
+|Fehler|Beschreibung|
+|---|---|
+|-1 invalid|Hash ist nicht gültig|
+|-1 not found|User wurde nicht gefunden|
+|-1 Verification Code not found|Es wurde noch kein Verifikationscode erzeugt. Bitt an mich melden!|
