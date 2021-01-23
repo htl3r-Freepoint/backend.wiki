@@ -14,8 +14,6 @@
 |Fehler|Beschreibung|
 |---|---|
 |-1 invalid|Hash ist nicht gültig|
-|||
-
 
 # /api/GetBetrieb.json
 Liefert ALLE Standorte von einer bestimmten Firma
