@@ -2,6 +2,7 @@
 //{id} = Firma ID; Wenn {id} < 0 --> Dann gibt es alle Rabatte aus
 * GET
 * POST
+
 |Name|Type|Nullable|
 |---|---|---|
 |UserID|int|nein|
