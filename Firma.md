@@ -9,7 +9,7 @@ Eine neue Firma Registrieren:
 |XEuro|int|nein|
 |datei|string|nein|
 |domain|string|nein|
-|UserId|int|nein|
+|UserID|int|nein|
 |hash|string|nein|
 ## Fehler:
 |Fehler|Beschreibung|
