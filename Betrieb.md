@@ -20,12 +20,10 @@ Liefert ALLE Standorte von einer bestimmten Firma
 ## POST
 |Name|Type|Nullable|
 |---|---|---|
-|FirmaID|int|nein|
+|FirmaID|int|ja|
 |UserID|int|nein|
 |hash|string|nein|
 
 |Fehler|Beschreibung|
 |---|---|
 |-1 invalid|Hash ist nicht gültig|
-|-1 Firma nicht gefunden||
-|-1 zu viele Firmen gefunden||
