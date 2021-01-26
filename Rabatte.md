@@ -1,7 +1,18 @@
-# /api/{id}/rabatt.json
-//{id} = Firma ID; Wenn {id} < 0 --> Dann gibt es alle Rabatte aus
-* GET
-* POST
+# /api/GetRabatt.json
+* POST:
+
+|Name|Type|Nullable|
+|---|---|---|
+|UserID|int|nein|
+|hash|string|nein|
+|FirmaID|int|ja|
+
+|Fehler|Beschreibung|
+|---|---|
+|-1 invalid|Hash ist nicht gültig|
+
+# /api/SaveRabatt.json
+* POST:
 
 |Name|Type|Nullable|
 |---|---|---|
