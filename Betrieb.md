@@ -20,7 +20,7 @@ Liefert ALLE Standorte von einer bestimmten Firma
 ## POST
 |Name|Type|Nullable|
 |---|---|---|
-|Firmenname|string|nein|
+|FirmaID|int|nein|
 |UserID|int|nein|
 |hash|string|nein|
 
