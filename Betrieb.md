@@ -1,4 +1,4 @@
-# /api/SaveBetrieb.json
+# /api/saveBetrieb
 ## POST:
 |Name|Type|Nullable|
 |---|---|---|
@@ -15,7 +15,7 @@
 |---|---|
 |-1 invalid|Hash ist nicht gültig|
 
-# /api/GetBetrieb.json
+# /api/getBetrieb
 Liefert ALLE Standorte von einer bestimmten Firma
 ## POST
 |Name|Type|Nullable|
