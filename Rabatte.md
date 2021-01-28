@@ -1,4 +1,4 @@
-# /api/GetRabatt.json
+# /api/getRabatt
 * POST:
 
 |Name|Type|Nullable|
@@ -11,7 +11,7 @@
 |---|---|
 |-1 invalid|Hash ist nicht gültig|
 
-# /api/SaveRabatt.json
+# /api/saveRabatt
 * POST:
 
 |Name|Type|Nullable|
