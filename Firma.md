@@ -1,13 +1,13 @@
 # /api/registerCompany
 ## POST:
 Eine neue Firma Registrieren:
-|Name|Type|Nullable|
+|Name|Type|Required|
 |---|---|---|
-|Name|sting|nein|
-|conversionRate|int|ja|
-|email|string|nein|
-|logo|date(string)|ja|
-|hash|string|nein|
+|Name|sting|yes|
+|conversionRate|int|no|
+|email|string|yes|
+|logo|date(string)|no|
+|hash|string|yes|
 ## Fehler:
 |Fehler|Beschreibung|
 |---|---|
