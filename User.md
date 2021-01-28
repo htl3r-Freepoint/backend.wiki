@@ -59,6 +59,12 @@ Params:
 |Name|Type|Nullable|
 |---|---|---|
 |hash|string|nein|
+
+Rückgabe:
+|Name|Type|
+|---|---|
+|valid|boolean|
+|verified|boolean|
 ***
 
 # /api/sendMail
