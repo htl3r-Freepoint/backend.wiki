@@ -1,4 +1,4 @@
-# /api/GetDesign.json
+# /api/getDesign
 ## POST:
 |Name|Type|Nullable|
 |---|---|---|
@@ -11,7 +11,7 @@
 |-1 Firma nicht gefunden||
 |-1 zu viele Firmen gefunden||
 |-1 invalid|Hash ist nicht gültig|
-# /api/SaveDesign.json
+# /api/saveDesign
 ## POST:
 Params:
 |Name|Type|Nullable|Beispiel|
