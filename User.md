@@ -53,7 +53,7 @@ Rückgabe:
 |-1 Not found|User wurde nicht gefunden|
 ***
 
-# /api/sendMail.json
+# /api/sendMail
 Falls der User die Mail noch einmal senden will
 ## POST
 Params:
