@@ -1,4 +1,4 @@
-# /api/firma
+# /api/saveFirma
 ## POST:
 Eine neue Firma Registrieren:
 |Name|Type|Nullable|
