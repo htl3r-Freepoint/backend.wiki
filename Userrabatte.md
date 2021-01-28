@@ -1,4 +1,4 @@
-# /api/GetUserrabatte.json
+# /api/getUserrabatte
 ## POST:
 |Name|Typ|nullable|
 |---|---|---|
@@ -11,7 +11,7 @@
 |-1 invalid|Hash ist nicht gültig|
 -------------------------------------------
 
-# /api/UseUserrabatte.json
+# /api/useUserrabatte
 ## PUT:
 Frag mich nicht, warum ich PUT gewählt habe XD
 |Name|Type|Nullable|Beschreibung|
