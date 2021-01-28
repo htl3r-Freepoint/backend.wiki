@@ -6,7 +6,6 @@ Eine neue Firma Registrieren:
 |Name|sting|nein|
 |conversionRate|int|ja|
 |datei|string|ja|
-|UserID|int|nein|
 |hash|string|nein|
 ## Fehler:
 |Fehler|Beschreibung|
