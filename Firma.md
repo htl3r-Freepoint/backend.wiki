@@ -5,8 +5,8 @@ Eine neue Firma Registrieren:
 |---|---|---|
 |Name|sting|nein|
 |conversionRate|int|ja|
-|email|string|ja|
-|logo|string(datei)|ja|
+|email|string|nein|
+|logo|date(string)|ja|
 |hash|string|nein|
 ## Fehler:
 |Fehler|Beschreibung|
