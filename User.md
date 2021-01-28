@@ -59,7 +59,7 @@ Params:
 |Name|Type|Nullable|
 |---|---|---|
 |hash|string|nein|
-
+***
 
 # /api/sendMail
 Falls der User die Mail noch einmal senden will
