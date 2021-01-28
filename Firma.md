@@ -1,14 +1,11 @@
-# /api/saveFirma
+# /api/saveCompany
 ## POST:
 Eine neue Firma Registrieren:
 |Name|Type|Nullable|
 |---|---|---|
-|owner|string|nein|
 |Name|sting|nein|
-|kontakt|string|nein|
-|XEuro|int|nein|
-|datei|string|nein|
-|domain|string|nein|
+|conversionRate|int|ja|
+|datei|string|ja|
 |UserID|int|nein|
 |hash|string|nein|
 ## Fehler:
