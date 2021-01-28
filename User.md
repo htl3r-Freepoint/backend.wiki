@@ -1,4 +1,4 @@
-# /api/RegisterUser.json
+# /api/registerUser
 ## POST:
 Params:
 |Name|Type|Nullable|
@@ -28,7 +28,7 @@ Rückgabe:
 ***
 
 
-# /api/loginUser.json
+# /api/loginUser
 Wenn der Hash ungültig ist, wird ein neuer generiert und zurück gegeben
 ## POST
 Params:
