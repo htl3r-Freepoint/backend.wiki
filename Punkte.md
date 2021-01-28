@@ -1,4 +1,4 @@
-# /api/GetPunkte.json
+# /api/getPunkte
 ## Post:
 |Name|Type|Nullable|
 |---|---|---|
