@@ -1,4 +1,4 @@
-# /api/AddQrCode.json
+# /api/addQrCode
 ## POST:
 |Name|Type|Nullable|
 |---|---|---|
