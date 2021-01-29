@@ -4,7 +4,7 @@
 |Name|Type|Nullable|
 |---|---|---|
 |hash|string|nein|
-|FirmaID|int|ja|
+|firmenname|string|ja|
 
 |Fehler|Beschreibung|
 |---|---|
