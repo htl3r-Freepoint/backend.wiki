@@ -16,13 +16,15 @@
 
 |Name|Type|Nullable|
 |---|---|---|
-|UserID|int|nein|
 |hash|string|nein|
-|fk_firma_id|int|nein|
-|beschreibung|string|nein|
-|rabattBeschreibung|string|nein|
-|datei|string|noch nicht|
-|XEuro|int|nein|
+|firmanname|string|nein|
+|price|float|ja|
+|title|string|nein|
+|text|string|ja|
+|is_percent|boolean|nein|
+|percentage|float|ja|
+|value|int|nein|
+|kategorie|string(mit ; getrennt)|ja|
 
 |Fehler|Beschreibung|
 |---|---|
