@@ -15,3 +15,12 @@ Eine neue Firma Registrieren:
 |-1 Domain|Domain existiert schon|
 |-1 Missing|Eine oder mehrere Sachen wurden nicht ausgefüllt|
 |-1 invalid|Hash ist nicht gültig|
+
+***
+# /api/registerCompany
+Gibt alle Firmen, die der User hat, zurück
+## POST:
+Eine neue Firma Registrieren:
+|Name|Type|Required|
+|---|---|---|
+|hash|string|yes|
