@@ -52,8 +52,8 @@ Rückgabe:
 ## Fehler
 |Fehler|Beschreibung|
 |---|---|
-|-1 Too Many|Es wurden zu viele User gefunden(SEHR unwarscheinlich)|
-|-1 Not found|User wurde nicht gefunden|
+|Username or Password is invalid|User wurde nicht gefunden|
+|Insuficient login Informaition|Es muss entweder der Hash oder ALLE ANDEREN Parameter angegeben werden|
 ***
 
 # /api/checkLogin
