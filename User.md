@@ -30,7 +30,9 @@ Rückgabe:
 
 # /api/loginUser
 Wenn der Hash ungültig ist, wird ein neuer generiert und zurück gegeben
+
 Wenn NUR der hash angegeben wird, wird der User zurück gelifert, dem der Hash gehört.
+
 Es müssen immer entweder der Hash oder ALLE ANDEREN Parameter angegeben werden
 ## POST
 Params:
