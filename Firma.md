@@ -17,10 +17,11 @@ Eine neue Firma Registrieren:
 |-1 invalid|Hash ist nicht gültig|
 
 ***
-# /api/registerCompany
+# /api/getCompany
 Gibt alle Firmen, die der User hat, zurück
 ## POST:
 Eine neue Firma Registrieren:
 |Name|Type|Required|
 |---|---|---|
 |hash|string|yes|
+|companyName|no|
