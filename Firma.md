@@ -27,3 +27,13 @@ Rückgabe:
 |conversionRate|
 |logo|
 |domain|
+
+# /api/updateCompany
+## POST:
+|Name|Type|Required|
+|---|---|---|
+|token|string|yes|
+|companyName|string|yes|
+|logo|string(datei)|no|
+|email|string|no|
+|conversionRate|float|no|
