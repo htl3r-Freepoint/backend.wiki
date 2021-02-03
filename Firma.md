@@ -28,6 +28,8 @@ Rückgabe:
 |logo|
 |domain|
 
+***
+
 # /api/updateCompany
 ## POST:
 |Name|Type|Required|
