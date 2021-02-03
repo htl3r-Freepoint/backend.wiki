@@ -55,6 +55,19 @@ Rückgabe:
 |Username or Password is invalid|User wurde nicht gefunden|
 |Insuficient login Informaition|Es muss entweder der Hash oder ALLE ANDEREN Parameter angegeben werden|
 ***
+# /api/changeUser
+Ändert die angegebenen Informatoinen. Es wird nur das geändert, was auch angegeben wird
+## POST
+|Name|Type|Nullable|
+|---|---|---|
+|token|string|nein|
+|username|string|ja|
+|email|string|ja|
+|firstName|string|ja|
+|lastName|string|ja|
+|oldPassword|string|ja|
+|newPassword|string|ja|
+***
 
 # /api/checkLogin
 ## POST:
@@ -69,6 +82,7 @@ Rückgabe:
 |valid|boolean|
 |verified|boolean|
 ***
+
 
 # /api/sendMail
 Falls der User die Mail noch einmal senden will
