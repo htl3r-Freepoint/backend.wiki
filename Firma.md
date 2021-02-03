@@ -20,7 +20,6 @@ Eine neue Firma Registrieren:
 # /api/getCompany
 Wenn kein Company Name angegeben wird, werde alle Firmen vom User zurück gegeben
 ## POST:
-Eine neue Firma Registrieren:
 |Name|Type|Required|
 |---|---|---|
 |hash|string|yes|
