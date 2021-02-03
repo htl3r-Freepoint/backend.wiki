@@ -8,13 +8,6 @@ Eine neue Firma Registrieren:
 |email|string|yes|
 |logo|date(string)|no|
 |hash|string|yes|
-## Fehler:
-|Fehler|Beschreibung|
-|---|---|
-|-1 Firmenname|Firmenname existiert schon|
-|-1 Domain|Domain existiert schon|
-|-1 Missing|Eine oder mehrere Sachen wurden nicht ausgefüllt|
-|-1 invalid|Hash ist nicht gültig|
 
 ***
 # /api/getCompany
