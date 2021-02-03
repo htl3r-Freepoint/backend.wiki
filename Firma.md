@@ -24,3 +24,13 @@ Wenn kein Company Name angegeben wird, werde alle Firmen vom User zurück gegebe
 |---|---|---|
 |hash|string|yes|
 |companyName|string|no|
+
+Rückgabe:
+|Name|
+|---|
+|owner|
+|companyName|
+|contactMail|
+|conversionRate|
+|logo|
+|domain|
