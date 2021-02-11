@@ -2,7 +2,6 @@
 ## Post:
 |Name|Type|Nullable|
 |---|---|---|
-|UserID|int|nein|
 |hash|string|nein|
 |FirmaID|int|ja|
 
