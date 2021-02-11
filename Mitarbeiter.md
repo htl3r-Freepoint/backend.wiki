@@ -9,5 +9,7 @@
 
 Rechte: 
 * 0: Kunde
-* 1: Angestellte   * 2: Verwalter
-     * 3: Owner
+* 1: Angestellte
+* 2: Verwalter
+* 3: Owner
+
