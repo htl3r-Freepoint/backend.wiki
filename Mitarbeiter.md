@@ -28,6 +28,8 @@
 |email|string|nein|
 |rechte|int|nein|
 
+***
+
 Rechte: 
 * 0: Kunde
 * 1: Angestellte
