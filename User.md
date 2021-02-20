@@ -68,6 +68,23 @@ Rückgabe:
 |oldPassword|string|ja|
 |newPassword|string|ja|
 ***
+# /api/getUser
+Gibt die Userdaten zurück
+## POST:
+Params:
+|Name|Type|Nullable|
+|---|---|---|
+|hash|string|nein|
+
+Rückgabe:
+|Name|Type|
+|---|---|
+|username|string|
+|FirstName|string|
+|LastName|string|
+|email|string|
+|verified|string|
+***
 
 # /api/checkLogin
 ## POST:
