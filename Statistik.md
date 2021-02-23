@@ -6,7 +6,7 @@ Gibt die Statistik vom allen Geschäften (vom User, dem der Hash gehört) zurüc
 |token|string|nein|
 
 ## Rückgabe:
-_Firmenname_: {
+_Firmenname_: [
 |Name|Type|
 |---|---|
 |app starts|int|
@@ -14,4 +14,4 @@ _Firmenname_: {
 |used coupons|int|
 |qr-codes scanned|int|
 
-}
+]
