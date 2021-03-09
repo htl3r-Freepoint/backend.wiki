@@ -20,7 +20,7 @@ Params:
 |datei|string|ja||
 |firmanname|string|nein||
 |typ|string|nein|Logo, TextColor, BannerColor, BackgroundColor, PrimaryColor, ...|
-|farbcode|String|nein|#0xFFFFFF|
+|farbcode|string|ja|#0xFFFFFF|
 |hash|string|nein||
 ## Fehler:
 |Fehler|Beschreibung|
