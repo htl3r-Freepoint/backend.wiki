@@ -17,10 +17,10 @@ Params:
 |Name|Type|Nullable|Beispiel|
 |---|---|---|---|
 |name|string|ja|Name vom Design|
-|datei|string|nein||
+|datei|string|ja||
 |firmanname|string|nein||
-|typ|string|nein|Logo, Hintergrund, ...|
-|id|int|nein||
+|typ|string|nein|Logo, Hintergrund, TextColor, BannerColor, BackgroundColor, PrimaryColor, ...|
+|farbcode|String|nein|#0xFFFFFF|
 |hash|string|nein||
 ## Fehler:
 |Fehler|Beschreibung|
