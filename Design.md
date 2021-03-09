@@ -19,7 +19,7 @@ Params:
 |name|string|ja|Name vom Design|
 |datei|string|ja||
 |firmanname|string|nein||
-|typ|string|nein|Logo, Hintergrund, TextColor, BannerColor, BackgroundColor, PrimaryColor, ...|
+|typ|string|nein|Logo, TextColor, BannerColor, BackgroundColor, PrimaryColor, ...|
 |farbcode|String|nein|#0xFFFFFF|
 |hash|string|nein||
 ## Fehler:
