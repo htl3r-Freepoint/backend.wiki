@@ -15,8 +15,7 @@ Wenn kein Company Name angegeben wird, werde alle Firmen vom User zurück gegebe
 ## POST:
 |Name|Type|Required|
 |---|---|---|
-|hash|string|yes|
-|companyName|string|no|
+|companyName|string|yes|
 
 Rückgabe:
 |Name|
