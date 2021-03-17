@@ -6,9 +6,11 @@
 |hash|string|ja|
 |firmenname|string|nein|
 
-|Fehler|Beschreibung|
-|---|---|
-|-1 invalid|Hash ist nicht gültig|
+|Rückgabe|
+|---|
+|_companyName_|
+|editRights|
+
 
 # /api/saveRabatt
 * POST:
