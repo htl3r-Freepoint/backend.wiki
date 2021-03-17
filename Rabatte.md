@@ -3,7 +3,7 @@
 
 |Name|Type|Nullable|
 |---|---|---|
-|hash|string|nein|
+|hash|string|ja|
 |firmenname|string|nein|
 
 |Fehler|Beschreibung|
