@@ -26,6 +26,7 @@
 |percentage|float|ja|
 |value|int|nein|
 |kategorie|string(mit ; getrennt)|ja|
+|pos|string|nein|
 
 |Fehler|Beschreibung|
 |---|---|
