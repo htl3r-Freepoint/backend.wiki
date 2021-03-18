@@ -34,6 +34,7 @@
 
 # /api/changeRabatt
 WICHTIG!! ES GIBT NUR EIN "DATA" OBJEKT. DA STEHEN ALLE UNTEREN DRINNEN. Beispiel:
+
 "data": '[{"id": 8,"hash": "HASH","price": 3.00}]'
 * POST:
 
