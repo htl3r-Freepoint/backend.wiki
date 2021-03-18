@@ -40,16 +40,11 @@ WICHTIG!! ES GIBT NUR EIN "DATA" OBJEKT. DA STEHEN ALLE UNTEREN DRINNEN. Beispie
 |Name|Type|Nullable|
 |---|---|---|
 |hash|string|nein|
-|firmanname|string|nein|
 |price|float|ja|
-|title|string|nein|
+|title|string|ja|
 |text|string|ja|
-|is_percent|boolean|nein|
+|is_percent|boolean|ja|
 |percentage|float|ja|
-|value|int|nein|
+|value|int|ja|
 |kategorie|string(mit ; getrennt)|ja|
-|pos|string|nein|
-
-|Fehler|Beschreibung|
-|---|---|
-|-1 invalid|Hash ist nicht gültig|
+|pos|string|ja|
